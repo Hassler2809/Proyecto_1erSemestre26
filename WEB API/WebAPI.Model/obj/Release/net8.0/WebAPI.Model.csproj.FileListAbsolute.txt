@@ -1,0 +1,12 @@
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Release\net8.0\WebAPI.Model.deps.json
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Release\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Release\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\refint\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Release\net8.0\ref\WebAPI.Model.dll

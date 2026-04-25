@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35861C4B-318B-4E63-8C39-2DFA17047AA6}|WebAPI.Data\\WebAPI.Data.csproj|c:\\users\\hassl\\desktop\\api\\web api\\webapi.data\\repository\\inventariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35861C4B-318B-4E63-8C39-2DFA17047AA6}|WebAPI.Data\\WebAPI.Data.csproj|solutionrelative:webapi.data\\repository\\inventariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35861C4B-318B-4E63-8C39-2DFA17047AA6}|WebAPI.Data\\WebAPI.Data.csproj|c:\\users\\hassl\\desktop\\api\\web api\\webapi.data\\repository\\auditoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35861C4B-318B-4E63-8C39-2DFA17047AA6}|WebAPI.Data\\WebAPI.Data.csproj|solutionrelative:webapi.data\\repository\\auditoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|c:\\users\\hassl\\desktop\\api\\web api\\webapi.model\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|solutionrelative:webapi.model\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD786003-EF85-4C2C-B13D-6FDA711FC834}|WebAPI\\WebAPI.csproj|c:\\users\\hassl\\desktop\\api\\web api\\webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD786003-EF85-4C2C-B13D-6FDA711FC834}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|c:\\users\\hassl\\desktop\\api\\web api\\webapi.model\\dto\\logoutrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|solutionrelative:webapi.model\\dto\\logoutrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Data\\Repository\\InventarioRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.Data\\Repository\\InventarioRepository.cs",
+              "ToolTip": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Data\\Repository\\InventarioRepository.cs",
+              "RelativeToolTip": "WebAPI.Data\\Repository\\InventarioRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T02:51:52.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuditoriaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Data\\Repository\\AuditoriaRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI.Data\\Repository\\AuditoriaRepository.cs",
+              "ToolTip": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Data\\Repository\\AuditoriaRepository.cs",
+              "RelativeToolTip": "WebAPI.Data\\Repository\\AuditoriaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T02:51:47.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetalleCompra.cs",
+              "DocumentMoniker": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Model\\DetalleCompra.cs",
+              "RelativeDocumentMoniker": "WebAPI.Model\\DetalleCompra.cs",
+              "ToolTip": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Model\\DetalleCompra.cs",
+              "RelativeToolTip": "WebAPI.Model\\DetalleCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T02:51:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T02:51:12.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogoutRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "RelativeDocumentMoniker": "WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "ToolTip": "C:\\Users\\hassl\\Desktop\\Api\\WEB API\\WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "RelativeToolTip": "WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T02:51:12.721Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

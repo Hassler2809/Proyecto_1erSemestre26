@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AxelP04\\Desktop\\TiendaApp\\WEB API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD786003-EF85-4C2C-B13D-6FDA711FC834}|WebAPI\\WebAPI.csproj|c:\\users\\axelp04\\desktop\\tiendaapp\\web api\\webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD786003-EF85-4C2C-B13D-6FDA711FC834}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|c:\\users\\axelp04\\desktop\\tiendaapp\\web api\\webapi.model\\dto\\logoutrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2C5E606-B693-4829-A41A-F3A6C8A339D4}|WebAPI.Model\\WebAPI.Model.csproj|solutionrelative:webapi.model\\dto\\logoutrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\AxelP04\\Desktop\\TiendaApp\\WEB API\\WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\AxelP04\\Desktop\\TiendaApp\\WEB API\\WebAPI\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAuwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T00:56:02.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogoutRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\AxelP04\\Desktop\\TiendaApp\\WEB API\\WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "RelativeDocumentMoniker": "WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "ToolTip": "C:\\Users\\AxelP04\\Desktop\\TiendaApp\\WEB API\\WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "RelativeToolTip": "WebAPI.Model\\DTO\\LogoutRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T00:55:13.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

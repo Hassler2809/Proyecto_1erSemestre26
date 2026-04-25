@@ -1,0 +1,95 @@
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\source\repos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+E:\BD\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+E:\BD\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+E:\BD\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+E:\BD\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Documentos\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Keylingggggggggggggg\3D Objects\2024\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Escritorio\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\Jean\OneDrive\Escritorio\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\Entrega 3año I semestre\WebAPIREST (3)\WebAPIREST\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.deps.json
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\bin\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.AssemblyReference.cache
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfoInputs.cache
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.AssemblyInfo.cs
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.csproj.CoreCompileInputs.cache
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.sourcelink.json
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\refint\WebAPI.Model.dll
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\WebAPI.Model.pdb
+C:\Users\AxelP04\Desktop\TiendaApp\WEB API\WebAPI.Model\obj\Debug\net8.0\ref\WebAPI.Model.dll
